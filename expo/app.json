@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Heart Snake",
+    "slug": "heart-snake",
+    "version": "1.0.0",
+    "orientation": "default",
+    "android": {"package": "com.heartsnake.game"},
+    "plugins": ["react-native-webview"]
+  }
+}
